@@ -13,6 +13,7 @@ A sample program for repository mining using GitPython.
 - Python 3.10.0
 - Git 2.29.2.windows.3
 - GitPython 3.1.24
+- mecab 0.996
 
 ## Pip install
 ```
@@ -33,6 +34,14 @@ $ pip install seaborn
 $ pip install tqdm
 ```
 
+```
+$ pip install mecab
+```
+
+```
+$ pip install wordcloud
+```
+
 ## Execution method
 ```
 $ python src/main.py
@@ -48,7 +57,7 @@ display command list
 
 ### clone
 ```
-$ clone [repository url]
+$ clone
 ```
 
 ### log
@@ -65,9 +74,16 @@ $ diff
 ```
 $ plot
 ```
+![sample.png](https://github.com/parsecmonkey/RepoMainForPy/blob/main/pic/sample.png "sample.png")
 
 ### exit
 ```
 $ exit
 ```
 session end
+
+
+## Font
+IPAex font is used in this system. Please refer to the link for the license of the font.
+
+[IPAex Font](IPAhttps://moji.or.jp/ipafont/ipaex00401/)
